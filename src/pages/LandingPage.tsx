@@ -32,7 +32,7 @@ export default function LandingPage() {
               variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
               className="mb-3 block text-[10px] font-medium uppercase tracking-[0.2em] text-[var(--text-subtle)]"
             >
-              Workspace
+              Pantiss One · Central ERP Platform
             </motion.span>
             <motion.h1
               variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0 } }}

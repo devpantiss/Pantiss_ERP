@@ -8,6 +8,7 @@ import { TopNavigation } from "../components/layout/TopNavigation";
 const LandingPage = lazy(() => import("../pages/LandingPage"));
 const ModulesPage = lazy(() => import("../pages/ModulesPage"));
 const MonitoringEvaluationPage = lazy(() => import("../pages/MonitoringEvaluationPage"));
+const AssetManagementPage = lazy(() => import("../pages/AssetManagementPage"));
 const HRPage = lazy(() => import("../pages/HRPage"));
 const CommunicationsPage = lazy(() => import("../pages/CommunicationsPage"));
 const BusinessDevelopmentPage = lazy(() => import("../pages/BusinessDevelopmentPage"));
@@ -28,7 +29,7 @@ export function App() {
   const location = useLocation();
   const reduceMotion = useReducedMotion();
   const [loading, setLoading] = useState(true);
-  const isEnterpriseWorkspace = location.pathname.startsWith("/monitoring-evaluation/") || location.pathname.startsWith("/communications") || location.pathname.startsWith("/business-development") || location.pathname.startsWith("/finance") || location.pathname.startsWith("/hr") || /^\/cxo\/[^/]+\/dashboard/.test(location.pathname);
+  const isEnterpriseWorkspace = location.pathname.startsWith("/asset-management") || location.pathname.startsWith("/monitoring-evaluation/") || location.pathname.startsWith("/communications") || location.pathname.startsWith("/business-development") || location.pathname.startsWith("/finance") || location.pathname.startsWith("/hr") || /^\/cxo\/[^/]+\/dashboard/.test(location.pathname);
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "auto" });
@@ -62,6 +63,7 @@ export function App() {
                   <Route path="/monitoring-evaluation/projects/:projectId" element={<MonitoringEvaluationPage />} />
                   <Route path="/monitoring-evaluation/projects/:projectId/centers/:centerId" element={<MonitoringEvaluationPage />} />
                   <Route path="/cxo/:role/:view" element={<CXOPage />} />
+                  <Route path="/asset-management/:section?" element={<AssetManagementPage />} />
                   <Route path="/hr/:section?" element={<HRPage />} />
                   <Route path="/communications/:section?" element={<CommunicationsPage />} />
                   <Route path="/business-development/:section?" element={<BusinessDevelopmentPage />} />

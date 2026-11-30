@@ -1,3 +1,4 @@
+import { PlatformLogo } from "../layout/Brand";
 import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { AlertCircle, Eye, EyeOff, WandSparkles, X } from "lucide-react";
@@ -153,12 +154,7 @@ export function LoginDialog({ module, onClose, onSuccess }: LoginDialogProps) {
         <div className="zoho-login-form-panel">
           {/* Brand logo */}
           <div className="zoho-login-brand">
-            <img
-              src="/pantiss-logo.png"
-              alt="Pantiss — Group of Non-Profits"
-              className="zoho-login-brand-logo"
-              draggable={false}
-            />
+            <PlatformLogo />
           </div>
 
           {/* Heading */}
@@ -193,7 +189,7 @@ export function LoginDialog({ module, onClose, onSuccess }: LoginDialogProps) {
                 required
                 value={userId}
                 onChange={(event) => setUserId(event.target.value)}
-                placeholder="Enter your Pantiss user ID"
+                placeholder="Enter your Pantiss One user ID"
                 className="zoho-field-input"
                 aria-invalid={Boolean(error)}
               />

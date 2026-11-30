@@ -1,6 +1,7 @@
 import { financeAreas } from "../finance/data";
 import { createSalaryRecords, payrollMonths } from "../finance/salaryData";
-import { skillCenters } from "../monitoring-evaluation/skillProjectData";
+import { projects, projectCenters } from "../../data/projectLocations";
+export { projects, projectCenters } from "../../data/projectLocations";
 
 export type Approval = "Pending" | "Approved" | "Rejected";
 export interface Employee {
@@ -142,12 +143,6 @@ export const monthlyFromAnnual = (annual: number) => Math.round(annual / 12);
 export const annualFromMonthly = (monthly: number) => Math.round(monthly * 12);
 /** Revised annual salary after applying an increment, rounded to the nearest Rupee. */
 export function revisedSalary(annual: number, incrementPercent: number) { return Math.round(annual * (1 + incrementPercent / 100)); }
-export const projects = financeAreas.flatMap(area => area.projects);
-export function projectCenters(projectId: string) {
-  const project = projects.find(item => item.id === projectId);
-  if (!project) return [];
-  return projectId === "FIN-SKI-01" ? skillCenters.map(center => ({ id: center.id, name: center.name })) : [{ id: `${projectId}:office`, name: `${project.location} · Project office` }];
-}
 export const leaves: { id: string; employeeId: string; type: string; start: string; end: string; days: number; balance: number; reason: string; adminStatus: Approval; adminBy?: string; adminAt?: string; adminNote?: string }[] = [
   { id: "LV-1041", employeeId: "PAN-EMP-0102", type: "Earned leave", start: "2026-10-12", end: "2026-10-14", days: 3, balance: 12, reason: "Family commitment. Training handover completed with the centre lead.", adminStatus: "Approved", adminBy: "Programme Admin (demo)", adminAt: "2026-10-08", adminNote: "Backup trainer confirmed; team coverage approved." },
   { id: "LV-1042", employeeId: "PAN-EMP-0104", type: "Casual leave", start: "2026-10-15", end: "2026-10-15", days: 1, balance: 5, reason: "Personal appointment. Field visit rescheduled.", adminStatus: "Pending" },

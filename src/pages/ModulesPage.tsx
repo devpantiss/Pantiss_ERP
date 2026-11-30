@@ -20,6 +20,10 @@ export default function ModulesPage() {
   const [selectedModule, setSelectedModule] = useState<ModuleItem | null>(null);
   const closeLogin = useCallback(() => setSelectedModule(null), []);
   const openModule = useCallback((module: ModuleItem) => {
+    if (module.id === "asset-management" && user?.moduleId === module.id && user.role === "asset-manager") {
+      navigate("/asset-management/overview");
+      return;
+    }
     if (module.id === "communications" && user?.moduleId === module.id && user.role === "communications-manager") {
       navigate("/communications/overview");
       return;
@@ -43,6 +47,7 @@ export default function ModulesPage() {
     setSelectedModule(module);
   }, [navigate, user]);
   const handleAuthenticated = useCallback((authenticatedUser: AuthUser) => {
+    if (selectedModule?.id === "asset-management") navigate("/asset-management/overview");
     if (selectedModule?.id === "communications") navigate("/communications/overview");
     if (selectedModule?.id === "business-development") navigate("/business-development/overview");
     if (selectedModule?.id === "human-resources") navigate("/hr/dashboard");

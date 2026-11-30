@@ -248,7 +248,7 @@ export function PageLoader({ onComplete }: { onComplete: () => void }) {
       exit={{ opacity: 0, scale: 0.98 }}
       transition={{ duration: 0.55, ease }}
       className="fixed inset-0 z-[100] overflow-hidden bg-[#09090b]"
-      aria-label="Pantiss ERP welcome"
+      aria-label="Pantiss One welcome"
     >
       {/* background layers */}
       <Particles />
@@ -369,10 +369,10 @@ export function PageLoader({ onComplete }: { onComplete: () => void }) {
           className="flex max-w-md flex-col items-center gap-2 text-center"
         >
           <span className="text-2xl font-semibold tracking-tight text-white/90 sm:text-3xl">
-            Pantiss ERP
+            Pantiss One
           </span>
           <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-white/35">
-            Group of Non-Profits
+            Central ERP Platform
           </span>
           <p className="mt-2 text-balance text-sm leading-6 text-white/50 sm:text-[15px]">
             One connected workspace for programs, people, finance and partnerships.

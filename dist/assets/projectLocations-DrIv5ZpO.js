@@ -1,0 +1,1 @@
+import{f as i}from"./data-0LoumxUy.js";import{s as n}from"./skillProjectData-CVvkoA6g.js";const r=i.flatMap(e=>e.projects);function f(e){const a=r.find(o=>o.id===e);return a?e==="FIN-SKI-01"?n.map(o=>({id:o.id,name:o.name})):[{id:`${e}:office`,name:`${a.location} · Project office`}]:[]}export{f as a,r as p};

@@ -56,6 +56,16 @@
       "allowedSections": []
     },
     {
+      "id": "asset.manager@pantiss.org",
+      "password": "Asset@123",
+      "name": "Neha Patel",
+      "initials": "NP",
+      "role": "asset-manager",
+      "roleLabel": "Asset Manager",
+      "moduleId": "asset-management",
+      "allowedSections": []
+    },
+    {
       "id": "strategy.manager@pantiss.org",
       "password": "Strategy@123",
       "name": "Ishita Jain",

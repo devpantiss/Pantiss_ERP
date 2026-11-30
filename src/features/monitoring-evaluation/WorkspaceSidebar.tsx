@@ -43,11 +43,11 @@ function SidebarContent({ collapsed, onNavigate }: { collapsed: boolean; onNavig
   return (
     <div className="flex h-full flex-col">
       <div className={cn("flex h-20 items-center border-b border-[var(--border)]", collapsed ? "justify-center px-3" : "px-5")}>
-        <Link to="/" className="focus-ring flex items-center gap-3 rounded-xl" aria-label="Pantiss home">
-          <img src="/pantiss-mark.png" alt="" className="size-10 shrink-0 rounded-xl object-contain" />
+        <Link to="/" className="focus-ring flex items-center gap-3 rounded-xl" aria-label="Pantiss One home">
+          <img src="/pantiss-mark-transparent.png" alt="" className="size-10 shrink-0 rounded-xl object-contain" />
           {!collapsed && (
             <span className="min-w-0">
-              <span className="block text-sm font-semibold tracking-[-0.02em] text-[var(--text)]">Pantiss ERP</span>
+              <span className="block text-sm font-semibold tracking-[-0.02em] text-[var(--text)]">Pantiss One</span>
               <span className="block truncate text-[10px] text-[var(--text-subtle)]">Monitoring & Evaluation</span>
             </span>
           )}

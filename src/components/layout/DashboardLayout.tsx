@@ -36,9 +36,9 @@ export function DashboardLayout({ workspaceNote = "Read-only monitoring · Demo"
 
   const sidebar = (compact: boolean) => <div className="flex h-full flex-col">
     <div className={cn("flex h-20 shrink-0 items-center border-b border-[var(--border)]", compact ? "justify-center px-3" : "px-5")}>
-      <Link to="/" aria-label="Pantiss home" className="focus-ring flex items-center gap-3 rounded-xl">
-        <img src="/pantiss-mark.png" alt="" className="size-10 shrink-0 rounded-xl object-contain" />
-        {!compact && <span><span className="block text-sm font-semibold text-[var(--text)]">Pantiss ERP</span><span className="block text-[10px] text-[var(--text-muted)]">{workspace}</span></span>}
+      <Link to="/" aria-label="Pantiss One home" className="focus-ring flex items-center gap-3 rounded-xl">
+        <img src="/pantiss-mark-transparent.png" alt="" className="size-10 shrink-0 rounded-xl object-contain" />
+        {!compact && <span><span className="block text-sm font-semibold text-[var(--text)]">Pantiss One</span><span className="block text-[10px] text-[var(--text-muted)]">{workspace}</span></span>}
       </Link>
     </div>
     <nav className="flex-1 space-y-1 overflow-y-auto px-3 py-5" aria-label={workspace}>

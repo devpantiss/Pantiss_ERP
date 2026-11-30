@@ -1,5 +1,6 @@
 import {
   BriefcaseBusiness,
+  Package,
   Building2,
   ChartNoAxesCombined,
   CircleDollarSign,
@@ -33,6 +34,7 @@ export const categories: Category[] = [
       { id: "monitoring-evaluation", title: "Monitoring & Evaluation", description: "Measure outcomes, impact and program performance.", icon: ChartNoAxesCombined, accent: "from-blue-500 to-cyan-400", status: "Live" },
       { id: "communications", title: "Communications", description: "Campaigns, content and stakeholder engagement.", icon: Megaphone, accent: "from-orange-400 to-amber-400", status: "Live" },
       { id: "business-development", title: "Business Development", description: "Opportunities, proposals and partner pipelines.", icon: TrendingUp, accent: "from-cyan-400 to-blue-500", status: "Live" },
+      { id: "asset-management", title: "Asset Management", description: "Assets, assignments, locations and maintenance in one place.", icon: Package, accent: "from-teal-500 to-cyan-500", status: "Live" },
       { id: "strategy-innovation", title: "Strategy & Innovation", description: "Ideas, initiatives and long-range planning.", icon: Lightbulb, accent: "from-amber-300 to-orange-400", status: "Soon" },
     ],
   },

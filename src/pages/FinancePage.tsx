@@ -161,10 +161,10 @@ export default function FinancePage() {
           onClick={() => navigate("/")}
           className="focus-ring flex items-center gap-3 rounded-xl"
         >
-          <img src="/pantiss-mark.png" alt="" className="size-10 rounded-xl object-contain" />
+          <img src="/pantiss-mark-transparent.png" alt="" className="size-10 rounded-xl object-contain" />
           {!collapsed && (
             <span className="text-left">
-              <span className="block text-sm font-semibold text-[var(--text)]">Pantiss ERP</span>
+              <span className="block text-sm font-semibold text-[var(--text)]">Pantiss One</span>
               <span className="block text-[10px] text-[var(--text-subtle)]">Finance Division</span>
             </span>
           )}

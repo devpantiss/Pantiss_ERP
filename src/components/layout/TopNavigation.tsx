@@ -20,7 +20,7 @@ export function TopNavigation() {
     >
       <nav
         aria-label="Main navigation"
-        className="mx-auto flex h-12 max-w-[1120px] items-center justify-between border-b border-[var(--border)] bg-[var(--nav-bg)] px-1"
+        className="mx-auto flex h-16 max-w-[1120px] items-center justify-between border-b border-[var(--border)] bg-[var(--nav-bg)] px-1"
       >
         <div className="flex min-w-0 items-center gap-3">
           {canGoBack && (

@@ -7,6 +7,7 @@ export type CoreOperationsRole =
   | "me-manager"
   | "communications-manager"
   | "business-development-manager"
+  | "asset-manager"
   | "strategy-manager";
 export type MESection = "dashboard" | "projects" | "reports" | "employee-status";
 

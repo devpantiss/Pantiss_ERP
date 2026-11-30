@@ -1,0 +1,1 @@
+import{a as o,f as e}from"./index-DRPwpEau.js";import{r}from"./router-nBXXWp8J.js";const n=[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]],u=o("chevron-right",n);function c(){const t=r.useContext(e);if(!t)throw new Error("useAuth must be used within AuthProvider");return t}export{u as C,c as u};
