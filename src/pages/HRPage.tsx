@@ -1,8 +1,9 @@
-import { Award, BriefcaseBusiness, CalendarCheck, CalendarDays, LayoutDashboard, Network, Target, UserCheck, UserPlus, Wallet } from "lucide-react";
+import { FileText, Award, BriefcaseBusiness, CalendarCheck, CalendarDays, LayoutDashboard, Network, Target, UserCheck, UserPlus, Wallet } from "lucide-react";
 import { Navigate, useNavigate, useParams } from "react-router-dom";
 import { DashboardLayout } from "../components/layout/DashboardLayout";
 import { useAuth } from "../hooks/useAuth";
 import { HRDashboard } from "../features/hr/HRDashboard";
+import { PayslipsView } from "../features/hr/PayslipsView";
 import { SalaryApprovalsView, LeaveView } from "../features/hr/ApprovalViews";
 import { AttendanceView } from "../features/hr/AttendanceView";
 import { OnboardingView, AssignmentView, DesignationsView } from "../features/hr/PeopleViews";
@@ -19,6 +20,7 @@ const navigation = [
   { label: "Project Assignment", to: "/hr/project-assignment", icon: Network },
   { label: "Job Designations", to: "/hr/job-designations", icon: BriefcaseBusiness },
   { label: "Salary Approvals", to: "/hr/salary", icon: Wallet },
+  { label: "Payslips", to: "/hr/payslips", icon: FileText },
   { label: "Attendance", to: "/hr/attendance", icon: CalendarCheck },
   { label: "Leave Management", to: "/hr/leave-management", icon: CalendarDays },
   { label: "KBI Metrics", to: "/hr/kbi-metrics", icon: Target },
@@ -31,6 +33,7 @@ const descriptions: Record<string, string> = {
   "project-assignment": "Connect each employee to a project and centre in their thematic area.",
   "job-designations": "Define the roles your teams need, organised by thematic area.",
   salary: "Review Admin-approved salaries and release them to Finance.",
+  payslips: "Prepare a monthly salary statement and print or save it as a PDF.",
   attendance: "Review punch times, live photo evidence and recorded locations from the employee platform.",
   "leave-management": "Track Admin clearance and record HR decisions on employee leave requests.",
   "kbi-metrics": "Employee-wise Key Behavioural Indicators for the annual appraisal cycle.",
@@ -56,10 +59,11 @@ function HRWorkspace({ section, title }: { section: string; title: string }) {
     {section === "project-assignment" && <AssignmentView store={store} />}
     {section === "job-designations" && <DesignationsView store={store} />}
     {section === "salary" && <SalaryApprovalsView />}
+    {section === "payslips" && <PayslipsView data={store.data} />}
     {section === "attendance" && <AttendanceView store={store} />}
     {section === "leave-management" && <LeaveView store={store} />}
     {section === "kbi-metrics" && <PerformanceView store={store} mode="kbi" />}
     {section === "appraisals" && <PerformanceView store={store} mode="appraisal" />}
-    <p className="cxo-footnote">Demo environment · HR changes are saved in this browser. Admin decisions are sample records. Live attendance, account activation and email delivery need the employee platform connection.</p>
+    {section !== "payslips" && <p className="cxo-footnote">Demo environment · HR changes are saved in this browser. Admin decisions are sample records. Live attendance, account activation and email delivery need the employee platform connection.</p>}
   </div>;
 }
