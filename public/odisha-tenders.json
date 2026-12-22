@@ -1,0 +1,345 @@
+{
+  "Odisha eProcurement": {
+    "url": "https://tendersodisha.gov.in/",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Angul": {
+    "url": "https://anugola.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Balasore": {
+    "url": "https://baleshwar.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Balangir": {
+    "url": "https://balangir.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Bargarh": {
+    "url": "https://baragada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Bhadrak": {
+    "url": "https://bhadrak.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Boudh": {
+    "url": "https://boudh.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Cuttack": {
+    "url": "https://kataka.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Deogarh": {
+    "url": "https://debagada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Dhenkanal": {
+    "url": "https://dhenkanal.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Gajapati": {
+    "url": "https://gajapati.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Ganjam": {
+    "url": "https://ganjam.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Jagatsinghpur": {
+    "url": "https://jagatsinghpur.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Jajpur": {
+    "url": "https://jajpur.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Jharsuguda": {
+    "url": "https://jharsuguda.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Kalahandi": {
+    "url": "https://kalahandi.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Kandhamal": {
+    "url": "https://kandhamal.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Kendrapara": {
+    "url": "https://kendrapada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Kendujhar": {
+    "url": "https://kendujhar.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": [
+      {
+        "reference": "RFP 1187",
+        "time": "17:00",
+        "office": "",
+        "title": "Selection of agency for industry-oriented, NSQF-aligned skill training and placement of youth in Kendujhar district",
+        "description": "",
+        "start": "2026-11-30",
+        "end": "2027-01-01",
+        "documents": [
+          "https://kendujhar.odisha.gov.in/sites/default/files/2026-10/Tender%20%283%29.pdf",
+          "https://kendujhar.odisha.gov.in/sites/default/files/2026-11/corrigendum-1_0.pdf",
+          "https://kendujhar.odisha.gov.in/sites/default/files/2026-11/Corrigendum%20-2%20%281%29.pdf",
+          "https://kendujhar.odisha.gov.in/sites/default/files/2026-12/Corrigendum_0.pdf",
+          "https://kendujhar.odisha.gov.in/sites/default/files/2026-12/Corrigendum-1%20%281%29.pdf"
+        ]
+      }
+    ]
+  },
+  "Khordha": {
+    "url": "https://khordha.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Koraput": {
+    "url": "https://koraput.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Malkangiri": {
+    "url": "https://malkangiri.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Mayurbhanj": {
+    "url": "https://mayurbhanj.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Nabarangpur": {
+    "url": "https://nabarangpur.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Nayagarh": {
+    "url": "https://nayagada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Nuapada": {
+    "url": "https://nuapada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Puri": {
+    "url": "https://puri.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Rayagada": {
+    "url": "https://rayagada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Sambalpur": {
+    "url": "https://sambalpur.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Subarnapur": {
+    "url": "https://subarnapur.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Sundargarh": {
+    "url": "https://sundaragada.odisha.gov.in/en/tenders-advertisements",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "DSDE": {
+    "url": "https://dsde.odisha.gov.in/en/tenders",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": [
+      {
+        "time": "17:00",
+        "reference": "RFP/DSDE/10/2026-27",
+        "start": "2026-12-11",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "mode": "Online (e-tender)",
+        "fee": "11,800",
+        "emd": "10,00,000",
+        "title": "Request for Proposal (RFP) for Engagement of Consulting Agency for Programme Management Unit (PMU) to support implementation of Dakshyata Vikas Yojana and other initiatives of DSDE",
+        "description": "",
+        "end": "2027-01-08",
+        "documents": [
+          "https://dtet.odisha.gov.in/public/uploads/tenders/1797247049RfPDocumentsFinal.pdf"
+        ]
+      },
+      {
+        "time": "17:00",
+        "reference": "RFP/DSDE/10/2026-27",
+        "start": "2026-12-11",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "mode": "Online (e-tender)",
+        "fee": "11,800",
+        "emd": "10,00,000",
+        "title": "Request for Proposal (RFP) for Engagement of Consulting Agency for Programme Management Unit (PMU) to support implementation of Dakshyata Vikas Yojana and other initiatives of DSDE",
+        "description": "",
+        "end": "2027-01-08",
+        "documents": [
+          "https://dsde.odisha.gov.in/public/uploads/tenders/1797247277RfPDocumentsFinal.pdf"
+        ]
+      },
+      {
+        "reference": "DSDE/EOI/11/2026-27",
+        "start": "2026-12-14",
+        "mode": "Speed Post or courier",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "title": "EOI for Empanelment of Training Partners for conducting Skill Training in Government Higher Education Institutions (HEIs) of Odisha",
+        "description": "",
+        "end": "2027-01-04",
+        "documents": [
+          "https://dtet.odisha.gov.in/public/uploads/tenders/1797247568EOI%20(1).pdf"
+        ]
+      },
+      {
+        "reference": "DSDE/EOI/11/2026-27",
+        "start": "2026-12-14",
+        "mode": "Speed Post or courier",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "title": "EOI for Empanelment of Training Partners for conducting Skill Training in Government Higher Education Institutions (HEIs) of Odisha",
+        "description": "",
+        "end": "2027-01-04",
+        "documents": [
+          "https://dsde.odisha.gov.in/public/uploads/tenders/1797247644EOI%20(1).pdf"
+        ]
+      }
+    ]
+  },
+  "DTET": {
+    "url": "https://dtet.odisha.gov.in/en/tenders",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": [
+      {
+        "time": "17:00",
+        "reference": "RFP/DSDE/10/2026-27",
+        "start": "2026-12-11",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "mode": "Online (e-tender)",
+        "fee": "11,800",
+        "emd": "10,00,000",
+        "title": "Request for Proposal (RFP) for Engagement of Consulting Agency for Programme Management Unit (PMU) to support implementation of Dakshyata Vikas Yojana and other initiatives of DSDE",
+        "description": "",
+        "end": "2027-01-08",
+        "documents": [
+          "https://dtet.odisha.gov.in/public/uploads/tenders/1797247049RfPDocumentsFinal.pdf"
+        ]
+      },
+      {
+        "time": "17:00",
+        "reference": "RFP/DSDE/10/2026-27",
+        "start": "2026-12-11",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "mode": "Online (e-tender)",
+        "fee": "11,800",
+        "emd": "10,00,000",
+        "title": "Request for Proposal (RFP) for Engagement of Consulting Agency for Programme Management Unit (PMU) to support implementation of Dakshyata Vikas Yojana and other initiatives of DSDE",
+        "description": "",
+        "end": "2027-01-08",
+        "documents": [
+          "https://dsde.odisha.gov.in/public/uploads/tenders/1797247277RfPDocumentsFinal.pdf"
+        ]
+      },
+      {
+        "reference": "DSDE/EOI/11/2026-27",
+        "start": "2026-12-14",
+        "mode": "Speed Post or courier",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "title": "EOI for Empanelment of Training Partners for conducting Skill Training in Government Higher Education Institutions (HEIs) of Odisha",
+        "description": "",
+        "end": "2027-01-04",
+        "documents": [
+          "https://dtet.odisha.gov.in/public/uploads/tenders/1797247568EOI%20(1).pdf"
+        ]
+      },
+      {
+        "reference": "DSDE/EOI/11/2026-27",
+        "start": "2026-12-14",
+        "mode": "Speed Post or courier",
+        "contact": "rfp@dsde.odisha.gov.in",
+        "title": "EOI for Empanelment of Training Partners for conducting Skill Training in Government Higher Education Institutions (HEIs) of Odisha",
+        "description": "",
+        "end": "2027-01-04",
+        "documents": [
+          "https://dsde.odisha.gov.in/public/uploads/tenders/1797247644EOI%20(1).pdf"
+        ]
+      }
+    ]
+  },
+  "NSDC": {
+    "url": "https://www.nsdcindia.org/active-tender",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "Government of Odisha": {
+    "url": "https://odisha.gov.in/en/tenders",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  },
+  "SDTE": {
+    "url": "https://sdte.odisha.gov.in/en/tenders",
+    "checked": "2026-12-22T11:20:58.483563+05:30",
+    "failed": false,
+    "items": []
+  }
+}
