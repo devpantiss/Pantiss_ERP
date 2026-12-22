@@ -29,23 +29,43 @@ test('local and hosted daily schedules agree on 10 AM IST', async () => {
   assert.ok(workflow.includes("cron: '30 4 * * *'"))
 })
 
-test('hosted refresh requires operator credentials and dispatches only the tender job', async t => {
+test('passwordless refresh checks shared history, joins active jobs and limits dispatches', async t => {
   const { default: refresh } = await import('../api/refresh-tenders.ts')
   const oldEnv = process.env
-  process.env = { ...oldEnv, TENDER_ACTIONS_TOKEN: 'test-only', TENDER_REFRESH_PASSWORD: 'example' }
+  process.env = { ...oldEnv, TENDER_ACTIONS_TOKEN: 'test-only' }
   t.after(() => { process.env = oldEnv })
-  const dispatch = t.mock.method(globalThis, 'fetch', async () => new Response(null, { status: 204 }))
   const headers = { origin: 'https://example.org', host: 'example.org', 'x-tender-refresh': '1' }
-  const res = { setHeader() {}, writeHead(code) { this.status = code; return this }, end() {} }
-  await refresh({ method: 'POST', headers }, res)
-  assert.equal(res.status, 401)
-  assert.equal(dispatch.mock.calls.length, 0)
-  headers.authorization = 'Basic ' + Buffer.from('refresh:example').toString('base64')
-  await refresh({ method: 'POST', headers }, res)
-  assert.equal(res.status, 202)
-  const [url, options] = dispatch.mock.calls[0].arguments
-  assert.ok(url.endsWith('/actions/workflows/odisha-tenders.yml/dispatches'))
-  assert.deepEqual(JSON.parse(options.body), { ref: 'main' })
+  async function request(changes = {}) {
+    const res = { setHeader(key, value) { this[key] = value }, writeHead(code) { this.status = code; return this }, end() {} }
+    await refresh({ method: 'POST', headers, ...changes }, res)
+    return res
+  }
+  let history
+  const calls = t.mock.method(globalThis, 'fetch', async (url, options) => {
+    assert.equal(options.headers.Authorization, 'Bearer test-only')
+    if (options.method === 'POST') {
+      assert.ok(url.endsWith('/actions/workflows/odisha-tenders.yml/dispatches'))
+      assert.deepEqual(JSON.parse(options.body), { ref: 'main' })
+      return new Response(null, { status: 204 })
+    }
+    assert.ok(url.includes('/runs?branch=main'))
+    return history ? Response.json({ workflow_runs: history }) : new Response(null, { status: 403 })
+  })
+  assert.equal((await request({ method: 'GET' })).status, 403)
+  assert.equal((await request({ headers: { ...headers, origin: 'https://another.org' } })).status, 403)
+  assert.equal(calls.mock.calls.length, 0)
+  assert.equal((await request()).status, 502)
+  history = [{ status: 'queued' }]
+  assert.equal((await request()).status, 202)
+  history = [{ status: 'completed', event: 'workflow_dispatch', created_at: new Date().toISOString() }]
+  const limited = await request()
+  assert.equal(limited.status, 429)
+  assert.ok(Number(limited['Retry-After']) > 0 && Number(limited['Retry-After']) <= 600)
+  history[0].created_at = new Date(Date.now() - 601000).toISOString()
+  const joined = await Promise.all([request(), request()])
+  assert.deepEqual(joined.map(r => r.status), [202, 202])
+  assert.equal((await request()).status, 429)
+  assert.equal(calls.mock.calls.filter(c => c.arguments[1].method === 'POST').length, 1)
 })
 
 test('application keys survive a refreshed deadline and distinguish works sharing a reference', () => {

@@ -57,6 +57,7 @@ export function ActiveTenders() {
   const [feed, setFeed] = useState<Feed>()
   const [failed, setFailed] = useState(false)
   const [refreshing, setRefreshing] = useState(false)
+  const [retryAt, setRetryAt] = useState(0)
   const [message, setMessage] = useState('')
   const [refreshError, setRefreshError] = useState('')
   const [now, setNow] = useState(Date.now)
@@ -78,21 +79,33 @@ export function ActiveTenders() {
     return () => { controller.abort(); clearInterval(timer) }
   }, [refreshing])
 
+  useEffect(() => {
+    if (!retryAt) return
+    const timer = setTimeout(() => setRetryAt(0), Math.max(0, retryAt - Date.now()))
+    return () => clearTimeout(timer)
+  }, [retryAt])
+
   async function refresh() {
     setRefreshing(true)
     setRefreshError('')
     setMessage('Checking tender portals…')
     try {
       const response = await fetch('/api/refresh-tenders', {
-        method: 'POST', headers: { 'X-Tender-Refresh': '1' },
+        method: 'POST', credentials: 'omit', headers: { 'X-Tender-Refresh': '1' },
       })
+      if (response.status === 429) {
+        const seconds = Number(response.headers.get('Retry-After')) || 600
+        setRetryAt(Date.now() + seconds * 1000)
+        setMessage('')
+        return
+      }
       if (response.status === 503) {
         setRefreshError('Manual refresh is not configured on this server.')
         return
       }
       if (response.status !== 204 && response.status !== 202) throw new Error()
       const previous = lastCheck(feed ?? {})
-      if (response.status === 202) setMessage('Refresh queued. Waiting for the updated feed…')
+      if (response.status === 202) setMessage('Refresh in progress. Waiting for the updated feed…')
       const deadline = Date.now() + 25 * 60_000
       do {
         if (response.status === 202) await new Promise(resolve => setTimeout(resolve, 15000))
@@ -134,11 +147,12 @@ export function ActiveTenders() {
       </div>
       <div className="bd-refresh">
         {checked > 0 && <span className="bd-muted">Last checked {stamp.format(checked)} IST</span>}
-        <button className="bd-button" disabled={refreshing} onClick={refresh}>
+        <button className="bd-button" disabled={refreshing || !!retryAt} aria-busy={refreshing} onClick={refresh}>
           <RefreshCw size={15} aria-hidden="true"/>{refreshing ? 'Refreshing…' : 'Refresh'}
         </button>
       </div>
     </div>
+    {retryAt > 0 && <p className="bd-notice" role="status">A refresh was requested recently. You can refresh again at {new Date(retryAt).toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata' })} IST.</p>}
     {refreshError || failed ? <p role="alert">{refreshError || 'Couldn’t load the latest feed.'}</p>
       : message && <p className="bd-notice" role="status">{message}</p>}
     {!feed && !failed && <p role="status">Loading tender notices…</p>}

@@ -52,9 +52,10 @@
   .bd-tenders .bd-panel-heading select { max-width: 68%; }
 }
 .bd-refresh { display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 12px; }
-.bd-refresh button:disabled { cursor: progress; opacity: .75; }
+.bd-refresh button:disabled { cursor: not-allowed; opacity: .75; }
+.bd-refresh button[aria-busy=true] { cursor: progress; }
 @media (prefers-reduced-motion: no-preference) {
-  .bd-refresh button:disabled svg { animation: bd-refresh-spin 1.2s linear infinite; }
+  .bd-refresh button[aria-busy=true] svg { animation: bd-refresh-spin 1.2s linear infinite; }
   @keyframes bd-refresh-spin { to { transform: rotate(360deg); } }
 }
 

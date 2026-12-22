@@ -17,6 +17,7 @@ export function nextScrape(now: Date) {
 function configure(server: ViteDevServer) {
   const root = server.config.root
   const python = resolve(root, '.venv/bin/python')
+  let retryAt = 0
   let running: Promise<void> | undefined
 
   function scrape() {
@@ -46,6 +47,12 @@ function configure(server: ViteDevServer) {
       res.writeHead(403).end()
       return
     }
+    if (!running && retryAt > Date.now()) {
+      res.setHeader('Retry-After', String(Math.ceil((retryAt - Date.now()) / 1000)))
+      res.writeHead(429).end()
+      return
+    }
+    if (!running) retryAt = Date.now() + 10 * 60_000
     try {
       await scrape()
       res.writeHead(204).end()
