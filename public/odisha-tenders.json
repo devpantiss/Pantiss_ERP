@@ -1,115 +1,149 @@
 {
   "Odisha eProcurement": {
     "url": "https://tendersodisha.gov.in/",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Angul": {
     "url": "https://anugola.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Balasore": {
     "url": "https://baleshwar.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Balangir": {
     "url": "https://balangir.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Bargarh": {
     "url": "https://baragada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Bhadrak": {
     "url": "https://bhadrak.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
-    "items": []
+    "items": [
+      {
+        "time": "",
+        "reference": "",
+        "start": "2026-12-24",
+        "contact": "",
+        "mode": "",
+        "fee": "",
+        "emd": "",
+        "office": "Zilla Parishad",
+        "title": "Sealed quotations are invited for Printing,supply and onsite installation of IEC branding material and Candidates Mobilization forms for implementation of DDU-GKY 2.2 in Bhadrak District.",
+        "description": "Sealed quotations are invited for Printing,supply and onsite installation of IEC branding material and Candidates Mobilization forms for implementation of DDU-GKY 2.2 in Bhadrak District .",
+        "end": "2026-12-31",
+        "documents": [
+          "https://bhadrak.odisha.gov.in/sites/default/files/2026-12/Quotation%20Call%20Note%20for%20Printing%20works%20of%20ORMAS_Bhadrak.pdf"
+        ]
+      }
+    ]
   },
   "Boudh": {
     "url": "https://boudh.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Cuttack": {
     "url": "https://kataka.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Deogarh": {
     "url": "https://debagada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Dhenkanal": {
     "url": "https://dhenkanal.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Gajapati": {
     "url": "https://gajapati.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Ganjam": {
     "url": "https://ganjam.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
-    "items": []
+    "items": [
+      {
+        "time": "",
+        "reference": "",
+        "start": "2026-12-23",
+        "contact": "",
+        "mode": "",
+        "fee": "",
+        "emd": "",
+        "office": "",
+        "title": "Tender notice@DDU-GKY 2.O ORMAS GANJAM",
+        "description": "",
+        "end": "2027-01-08",
+        "documents": [
+          "https://ganjam.odisha.gov.in/sites/default/files/2026-12/Tender%20notice%40DDU-GKY%202.O%20ORMAS%20GANJAM_0.pdf"
+        ]
+      }
+    ]
   },
   "Jagatsinghpur": {
     "url": "https://jagatsinghpur.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Jajpur": {
     "url": "https://jajpur.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Jharsuguda": {
     "url": "https://jharsuguda.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Kalahandi": {
     "url": "https://kalahandi.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Kandhamal": {
     "url": "https://kandhamal.odisha.gov.in/en/tenders-advertisements",
     "checked": "2026-12-23T17:14:10.699153+05:30",
-    "failed": false,
+    "failed": true,
     "items": []
   },
   "Kendrapara": {
     "url": "https://kendrapada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Kendujhar": {
     "url": "https://kendujhar.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": [
       {
@@ -132,49 +166,49 @@
   },
   "Khordha": {
     "url": "https://khordha.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Koraput": {
     "url": "https://koraput.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Malkangiri": {
     "url": "https://malkangiri.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Mayurbhanj": {
     "url": "https://mayurbhanj.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Nabarangpur": {
     "url": "https://nabarangpur.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Nayagarh": {
     "url": "https://nayagada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Nuapada": {
     "url": "https://nuapada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Puri": {
     "url": "https://puri.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": [
       {
@@ -197,25 +231,25 @@
   },
   "Rayagada": {
     "url": "https://rayagada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Sambalpur": {
     "url": "https://sambalpur.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Subarnapur": {
     "url": "https://subarnapur.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
   "Sundargarh": {
     "url": "https://sundaragada.odisha.gov.in/en/tenders-advertisements",
-    "checked": "2026-12-23T17:14:10.699153+05:30",
+    "checked": "2026-12-24T17:19:49.317782+05:30",
     "failed": false,
     "items": []
   },
